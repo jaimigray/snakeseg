@@ -13,7 +13,7 @@
     ],
     "species": [
         "What is your specimen's species?",
-        ""
+        "Crotalus intermedius"
     ],
     "biologicalSex": [
         "What is your specimen's sex?",
@@ -58,4 +58,5 @@
     "scanDimensions": "(606, 507, 959)",
     "scanSpacing": "(0.019033600000000005, 0.019033600000000005, 0.019033600000000005)",
     "fileFormatVersion": 1
+
 }
